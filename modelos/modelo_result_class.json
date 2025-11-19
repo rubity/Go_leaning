@@ -1,0 +1,1274 @@
+{
+  "TrainingData": null,
+  "Root": {
+    "node_type": 2,
+    "children": {
+      "0": {
+        "node_type": 2,
+        "children": {
+          "0": {
+            "node_type": 1,
+            "children": null,
+            "class_dist": {
+              "invalid": 7
+            },
+            "class_string": "invalid",
+            "decision_tree_rule": {
+              "split_attribute": "unknown",
+              "split_val": 0
+            }
+          },
+          "1": {
+            "node_type": 2,
+            "children": {
+              "0": {
+                "node_type": 1,
+                "children": null,
+                "class_dist": {
+                  "invalid": 4
+                },
+                "class_string": "invalid",
+                "decision_tree_rule": {
+                  "split_attribute": "unknown",
+                  "split_val": 0
+                }
+              },
+              "1": {
+                "node_type": 2,
+                "children": {
+                  "0": {
+                    "node_type": 2,
+                    "children": {
+                      "0": {
+                        "node_type": 1,
+                        "children": null,
+                        "class_dist": {
+                          "invalid": 3
+                        },
+                        "class_string": "invalid",
+                        "decision_tree_rule": {
+                          "split_attribute": "unknown",
+                          "split_val": 0
+                        }
+                      },
+                      "1": {
+                        "node_type": 1,
+                        "children": null,
+                        "class_dist": {
+                          "positive": 1
+                        },
+                        "class_string": "positive",
+                        "decision_tree_rule": {
+                          "split_attribute": "unknown",
+                          "split_val": 0
+                        }
+                      }
+                    },
+                    "class_dist": {
+                      "invalid": 3,
+                      "positive": 1
+                    },
+                    "class_string": "invalid",
+                    "decision_tree_rule": {
+                      "split_attribute": {
+                        "attr": {
+                          "precision": 6
+                        },
+                        "name": "sample_pH",
+                        "type": "float"
+                      },
+                      "split_val": 8.19
+                    }
+                  },
+                  "1": {
+                    "node_type": 2,
+                    "children": {
+                      "0": {
+                        "node_type": 1,
+                        "children": null,
+                        "class_dist": {
+                          "negative": 228
+                        },
+                        "class_string": "negative",
+                        "decision_tree_rule": {
+                          "split_attribute": "unknown",
+                          "split_val": 0
+                        }
+                      },
+                      "1": {
+                        "node_type": 2,
+                        "children": {
+                          "0": {
+                            "node_type": 2,
+                            "children": {
+                              "0": {
+                                "node_type": 2,
+                                "children": {
+                                  "0": {
+                                    "node_type": 2,
+                                    "children": {
+                                      "0": {
+                                        "node_type": 1,
+                                        "children": null,
+                                        "class_dist": {
+                                          "negative": 3
+                                        },
+                                        "class_string": "negative",
+                                        "decision_tree_rule": {
+                                          "split_attribute": "unknown",
+                                          "split_val": 0
+                                        }
+                                      },
+                                      "1": {
+                                        "node_type": 2,
+                                        "children": {
+                                          "0": {
+                                            "node_type": 1,
+                                            "children": null,
+                                            "class_dist": {
+                                              "negative": 1
+                                            },
+                                            "class_string": "negative",
+                                            "decision_tree_rule": {
+                                              "split_attribute": "unknown",
+                                              "split_val": 0
+                                            }
+                                          },
+                                          "1": {
+                                            "node_type": 1,
+                                            "children": null,
+                                            "class_dist": {
+                                              "positive": 2
+                                            },
+                                            "class_string": "positive",
+                                            "decision_tree_rule": {
+                                              "split_attribute": "unknown",
+                                              "split_val": 0
+                                            }
+                                          }
+                                        },
+                                        "class_dist": {
+                                          "negative": 1,
+                                          "positive": 2
+                                        },
+                                        "class_string": "positive",
+                                        "decision_tree_rule": {
+                                          "split_attribute": {
+                                            "attr": {
+                                              "precision": 6
+                                            },
+                                            "name": "expiry_days_left",
+                                            "type": "float"
+                                          },
+                                          "split_val": 43.5
+                                        }
+                                      }
+                                    },
+                                    "class_dist": {
+                                      "negative": 4,
+                                      "positive": 2
+                                    },
+                                    "class_string": "negative",
+                                    "decision_tree_rule": {
+                                      "split_attribute": {
+                                        "attr": {
+                                          "precision": 6
+                                        },
+                                        "name": "tilt_deg",
+                                        "type": "float"
+                                      },
+                                      "split_val": 1.2
+                                    }
+                                  },
+                                  "1": {
+                                    "node_type": 1,
+                                    "children": null,
+                                    "class_dist": {
+                                      "negative": 18
+                                    },
+                                    "class_string": "negative",
+                                    "decision_tree_rule": {
+                                      "split_attribute": "unknown",
+                                      "split_val": 0
+                                    }
+                                  }
+                                },
+                                "class_dist": {
+                                  "negative": 22,
+                                  "positive": 2
+                                },
+                                "class_string": "negative",
+                                "decision_tree_rule": {
+                                  "split_attribute": {
+                                    "attr": {
+                                      "precision": 6
+                                    },
+                                    "name": "sample_temp_C",
+                                    "type": "float"
+                                  },
+                                  "split_val": 20.7
+                                }
+                              },
+                              "1": {
+                                "node_type": 1,
+                                "children": null,
+                                "class_dist": {
+                                  "negative": 44
+                                },
+                                "class_string": "negative",
+                                "decision_tree_rule": {
+                                  "split_attribute": "unknown",
+                                  "split_val": 0
+                                }
+                              }
+                            },
+                            "class_dist": {
+                              "negative": 66,
+                              "positive": 2
+                            },
+                            "class_string": "negative",
+                            "decision_tree_rule": {
+                              "split_attribute": {
+                                "attr": {
+                                  "precision": 6
+                                },
+                                "name": "incerteza_estimativa_ppb",
+                                "type": "float"
+                              },
+                              "split_val": 2.93
+                            }
+                          },
+                          "1": {
+                            "node_type": 2,
+                            "children": {
+                              "0": {
+                                "node_type": 1,
+                                "children": null,
+                                "class_dist": {
+                                  "positive": 2
+                                },
+                                "class_string": "positive",
+                                "decision_tree_rule": {
+                                  "split_attribute": "unknown",
+                                  "split_val": 0
+                                }
+                              },
+                              "1": {
+                                "node_type": 2,
+                                "children": {
+                                  "0": {
+                                    "node_type": 1,
+                                    "children": null,
+                                    "class_dist": {
+                                      "negative": 9
+                                    },
+                                    "class_string": "negative",
+                                    "decision_tree_rule": {
+                                      "split_attribute": "unknown",
+                                      "split_val": 0
+                                    }
+                                  },
+                                  "1": {
+                                    "node_type": 1,
+                                    "children": null,
+                                    "class_dist": {
+                                      "positive": 1
+                                    },
+                                    "class_string": "positive",
+                                    "decision_tree_rule": {
+                                      "split_attribute": "unknown",
+                                      "split_val": 0
+                                    }
+                                  }
+                                },
+                                "class_dist": {
+                                  "negative": 9,
+                                  "positive": 1
+                                },
+                                "class_string": "negative",
+                                "decision_tree_rule": {
+                                  "split_attribute": {
+                                    "attr": {
+                                      "precision": 6
+                                    },
+                                    "name": "incerteza_estimativa_ppb",
+                                    "type": "float"
+                                  },
+                                  "split_val": 3.2750000000000004
+                                }
+                              }
+                            },
+                            "class_dist": {
+                              "negative": 9,
+                              "positive": 3
+                            },
+                            "class_string": "negative",
+                            "decision_tree_rule": {
+                              "split_attribute": {
+                                "attr": {
+                                  "precision": 6
+                                },
+                                "name": "ambient_T_C",
+                                "type": "float"
+                              },
+                              "split_val": 19.8
+                            }
+                          }
+                        },
+                        "class_dist": {
+                          "negative": 75,
+                          "positive": 5
+                        },
+                        "class_string": "negative",
+                        "decision_tree_rule": {
+                          "split_attribute": {
+                            "attr": {
+                              "precision": 6
+                            },
+                            "name": "sample_turbidity_NTU",
+                            "type": "float"
+                          },
+                          "split_val": 28.9
+                        }
+                      }
+                    },
+                    "class_dist": {
+                      "negative": 303,
+                      "positive": 5
+                    },
+                    "class_string": "negative",
+                    "decision_tree_rule": {
+                      "split_attribute": {
+                        "attr": {
+                          "precision": 6
+                        },
+                        "name": "estimated_concentration_ppb",
+                        "type": "float"
+                      },
+                      "split_val": 21.625
+                    }
+                  }
+                },
+                "class_dist": {
+                  "invalid": 3,
+                  "negative": 303,
+                  "positive": 6
+                },
+                "class_string": "negative",
+                "decision_tree_rule": {
+                  "split_attribute": {
+                    "attr": {
+                      "precision": 6
+                    },
+                    "name": "sample_volume_uL",
+                    "type": "float"
+                  },
+                  "split_val": 50.6
+                }
+              }
+            },
+            "class_dist": {
+              "invalid": 7,
+              "negative": 303,
+              "positive": 6
+            },
+            "class_string": "negative",
+            "decision_tree_rule": {
+              "split_attribute": {
+                "attr": {
+                  "precision": 6
+                },
+                "name": "control_line_ok",
+                "type": "float"
+              },
+              "split_val": 0.5
+            }
+          }
+        },
+        "class_dist": {
+          "invalid": 14,
+          "negative": 303,
+          "positive": 6
+        },
+        "class_string": "negative",
+        "decision_tree_rule": {
+          "split_attribute": {
+            "attr": {
+              "precision": 6
+            },
+            "name": "time_to_migrate_s",
+            "type": "float"
+          },
+          "split_val": 159.2
+        }
+      },
+      "1": {
+        "node_type": 2,
+        "children": {
+          "0": {
+            "node_type": 1,
+            "children": null,
+            "class_dist": {
+              "invalid": 19
+            },
+            "class_string": "invalid",
+            "decision_tree_rule": {
+              "split_attribute": "unknown",
+              "split_val": 0
+            }
+          },
+          "1": {
+            "node_type": 2,
+            "children": {
+              "0": {
+                "node_type": 1,
+                "children": null,
+                "class_dist": {
+                  "invalid": 12
+                },
+                "class_string": "invalid",
+                "decision_tree_rule": {
+                  "split_attribute": "unknown",
+                  "split_val": 0
+                }
+              },
+              "1": {
+                "node_type": 2,
+                "children": {
+                  "0": {
+                    "node_type": 1,
+                    "children": null,
+                    "class_dist": {
+                      "invalid": 9
+                    },
+                    "class_string": "invalid",
+                    "decision_tree_rule": {
+                      "split_attribute": "unknown",
+                      "split_val": 0
+                    }
+                  },
+                  "1": {
+                    "node_type": 2,
+                    "children": {
+                      "0": {
+                        "node_type": 2,
+                        "children": {
+                          "0": {
+                            "node_type": 2,
+                            "children": {
+                              "0": {
+                                "node_type": 2,
+                                "children": {
+                                  "0": {
+                                    "node_type": 2,
+                                    "children": {
+                                      "0": {
+                                        "node_type": 1,
+                                        "children": null,
+                                        "class_dist": {
+                                          "negative": 3
+                                        },
+                                        "class_string": "negative",
+                                        "decision_tree_rule": {
+                                          "split_attribute": "unknown",
+                                          "split_val": 0
+                                        }
+                                      },
+                                      "1": {
+                                        "node_type": 1,
+                                        "children": null,
+                                        "class_dist": {
+                                          "positive": 16
+                                        },
+                                        "class_string": "positive",
+                                        "decision_tree_rule": {
+                                          "split_attribute": "unknown",
+                                          "split_val": 0
+                                        }
+                                      }
+                                    },
+                                    "class_dist": {
+                                      "negative": 3,
+                                      "positive": 16
+                                    },
+                                    "class_string": "positive",
+                                    "decision_tree_rule": {
+                                      "split_attribute": {
+                                        "attr": {
+                                          "precision": 6
+                                        },
+                                        "name": "incerteza_estimativa_ppb",
+                                        "type": "float"
+                                      },
+                                      "split_val": 2.245
+                                    }
+                                  },
+                                  "1": {
+                                    "node_type": 2,
+                                    "children": {
+                                      "0": {
+                                        "node_type": 2,
+                                        "children": {
+                                          "0": {
+                                            "node_type": 1,
+                                            "children": null,
+                                            "class_dist": {
+                                              "negative": 2
+                                            },
+                                            "class_string": "negative",
+                                            "decision_tree_rule": {
+                                              "split_attribute": "unknown",
+                                              "split_val": 0
+                                            }
+                                          },
+                                          "1": {
+                                            "node_type": 1,
+                                            "children": null,
+                                            "class_dist": {
+                                              "positive": 3
+                                            },
+                                            "class_string": "positive",
+                                            "decision_tree_rule": {
+                                              "split_attribute": "unknown",
+                                              "split_val": 0
+                                            }
+                                          }
+                                        },
+                                        "class_dist": {
+                                          "negative": 2,
+                                          "positive": 3
+                                        },
+                                        "class_string": "positive",
+                                        "decision_tree_rule": {
+                                          "split_attribute": {
+                                            "attr": {
+                                              "precision": 6
+                                            },
+                                            "name": "sample_turbidity_NTU",
+                                            "type": "float"
+                                          },
+                                          "split_val": 8.399999999999999
+                                        }
+                                      },
+                                      "1": {
+                                        "node_type": 1,
+                                        "children": null,
+                                        "class_dist": {
+                                          "negative": 4
+                                        },
+                                        "class_string": "negative",
+                                        "decision_tree_rule": {
+                                          "split_attribute": "unknown",
+                                          "split_val": 0
+                                        }
+                                      }
+                                    },
+                                    "class_dist": {
+                                      "negative": 6,
+                                      "positive": 3
+                                    },
+                                    "class_string": "negative",
+                                    "decision_tree_rule": {
+                                      "split_attribute": {
+                                        "attr": {
+                                          "precision": 6
+                                        },
+                                        "name": "time_since_sampling_min",
+                                        "type": "float"
+                                      },
+                                      "split_val": 102.25
+                                    }
+                                  }
+                                },
+                                "class_dist": {
+                                  "negative": 9,
+                                  "positive": 19
+                                },
+                                "class_string": "positive",
+                                "decision_tree_rule": {
+                                  "split_attribute": {
+                                    "attr": {
+                                      "precision": 6
+                                    },
+                                    "name": "expiry_days_left",
+                                    "type": "float"
+                                  },
+                                  "split_val": 372
+                                }
+                              },
+                              "1": {
+                                "node_type": 2,
+                                "children": {
+                                  "0": {
+                                    "node_type": 1,
+                                    "children": null,
+                                    "class_dist": {
+                                      "negative": 1
+                                    },
+                                    "class_string": "negative",
+                                    "decision_tree_rule": {
+                                      "split_attribute": "unknown",
+                                      "split_val": 0
+                                    }
+                                  },
+                                  "1": {
+                                    "node_type": 1,
+                                    "children": null,
+                                    "class_dist": {
+                                      "positive": 50
+                                    },
+                                    "class_string": "positive",
+                                    "decision_tree_rule": {
+                                      "split_attribute": "unknown",
+                                      "split_val": 0
+                                    }
+                                  }
+                                },
+                                "class_dist": {
+                                  "negative": 1,
+                                  "positive": 50
+                                },
+                                "class_string": "positive",
+                                "decision_tree_rule": {
+                                  "split_attribute": {
+                                    "attr": {
+                                      "precision": 6
+                                    },
+                                    "name": "controle_interno_result",
+                                    "type": "float"
+                                  },
+                                  "split_val": 1.5
+                                }
+                              }
+                            },
+                            "class_dist": {
+                              "negative": 10,
+                              "positive": 69
+                            },
+                            "class_string": "positive",
+                            "decision_tree_rule": {
+                              "split_attribute": {
+                                "attr": {
+                                  "precision": 6
+                                },
+                                "name": "tilt_deg",
+                                "type": "float"
+                              },
+                              "split_val": 1.15
+                            }
+                          },
+                          "1": {
+                            "node_type": 2,
+                            "children": {
+                              "0": {
+                                "node_type": 1,
+                                "children": null,
+                                "class_dist": {
+                                  "positive": 7
+                                },
+                                "class_string": "positive",
+                                "decision_tree_rule": {
+                                  "split_attribute": "unknown",
+                                  "split_val": 0
+                                }
+                              },
+                              "1": {
+                                "node_type": 2,
+                                "children": {
+                                  "0": {
+                                    "node_type": 1,
+                                    "children": null,
+                                    "class_dist": {
+                                      "positive": 5
+                                    },
+                                    "class_string": "positive",
+                                    "decision_tree_rule": {
+                                      "split_attribute": "unknown",
+                                      "split_val": 0
+                                    }
+                                  },
+                                  "1": {
+                                    "node_type": 2,
+                                    "children": {
+                                      "0": {
+                                        "node_type": 1,
+                                        "children": null,
+                                        "class_dist": {
+                                          "positive": 4
+                                        },
+                                        "class_string": "positive",
+                                        "decision_tree_rule": {
+                                          "split_attribute": "unknown",
+                                          "split_val": 0
+                                        }
+                                      },
+                                      "1": {
+                                        "node_type": 2,
+                                        "children": {
+                                          "0": {
+                                            "node_type": 2,
+                                            "children": {
+                                              "0": {
+                                                "node_type": 1,
+                                                "children": null,
+                                                "class_dist": {
+                                                  "positive": 3
+                                                },
+                                                "class_string": "positive",
+                                                "decision_tree_rule": {
+                                                  "split_attribute": "unknown",
+                                                  "split_val": 0
+                                                }
+                                              },
+                                              "1": {
+                                                "node_type": 2,
+                                                "children": {
+                                                  "0": {
+                                                    "node_type": 2,
+                                                    "children": {
+                                                      "0": {
+                                                        "node_type": 1,
+                                                        "children": null,
+                                                        "class_dist": {
+                                                          "negative": 1
+                                                        },
+                                                        "class_string": "negative",
+                                                        "decision_tree_rule": {
+                                                          "split_attribute": "unknown",
+                                                          "split_val": 0
+                                                        }
+                                                      },
+                                                      "1": {
+                                                        "node_type": 1,
+                                                        "children": null,
+                                                        "class_dist": {
+                                                          "positive": 2
+                                                        },
+                                                        "class_string": "positive",
+                                                        "decision_tree_rule": {
+                                                          "split_attribute": "unknown",
+                                                          "split_val": 0
+                                                        }
+                                                      }
+                                                    },
+                                                    "class_dist": {
+                                                      "negative": 1,
+                                                      "positive": 2
+                                                    },
+                                                    "class_string": "positive",
+                                                    "decision_tree_rule": {
+                                                      "split_attribute": {
+                                                        "attr": {
+                                                          "precision": 6
+                                                        },
+                                                        "name": "sample_turbidity_NTU",
+                                                        "type": "float"
+                                                      },
+                                                      "split_val": 15.05
+                                                    }
+                                                  },
+                                                  "1": {
+                                                    "node_type": 2,
+                                                    "children": {
+                                                      "0": {
+                                                        "node_type": 2,
+                                                        "children": {
+                                                          "0": {
+                                                            "node_type": 1,
+                                                            "children": null,
+                                                            "class_dist": {
+                                                              "negative": 1
+                                                            },
+                                                            "class_string": "negative",
+                                                            "decision_tree_rule": {
+                                                              "split_attribute": "unknown",
+                                                              "split_val": 0
+                                                            }
+                                                          },
+                                                          "1": {
+                                                            "node_type": 1,
+                                                            "children": null,
+                                                            "class_dist": {
+                                                              "positive": 2
+                                                            },
+                                                            "class_string": "positive",
+                                                            "decision_tree_rule": {
+                                                              "split_attribute": "unknown",
+                                                              "split_val": 0
+                                                            }
+                                                          }
+                                                        },
+                                                        "class_dist": {
+                                                          "negative": 1,
+                                                          "positive": 2
+                                                        },
+                                                        "class_string": "positive",
+                                                        "decision_tree_rule": {
+                                                          "split_attribute": {
+                                                            "attr": {
+                                                              "precision": 6
+                                                            },
+                                                            "name": "sample_temp_C",
+                                                            "type": "float"
+                                                          },
+                                                          "split_val": 23.450000000000003
+                                                        }
+                                                      },
+                                                      "1": {
+                                                        "node_type": 1,
+                                                        "children": null,
+                                                        "class_dist": {
+                                                          "negative": 10
+                                                        },
+                                                        "class_string": "negative",
+                                                        "decision_tree_rule": {
+                                                          "split_attribute": "unknown",
+                                                          "split_val": 0
+                                                        }
+                                                      }
+                                                    },
+                                                    "class_dist": {
+                                                      "negative": 11,
+                                                      "positive": 2
+                                                    },
+                                                    "class_string": "negative",
+                                                    "decision_tree_rule": {
+                                                      "split_attribute": {
+                                                        "attr": {
+                                                          "precision": 6
+                                                        },
+                                                        "name": "lon",
+                                                        "type": "float"
+                                                      },
+                                                      "split_val": -43.230897999999996
+                                                    }
+                                                  }
+                                                },
+                                                "class_dist": {
+                                                  "negative": 12,
+                                                  "positive": 4
+                                                },
+                                                "class_string": "negative",
+                                                "decision_tree_rule": {
+                                                  "split_attribute": {
+                                                    "attr": {
+                                                      "precision": 6
+                                                    },
+                                                    "name": "tilt_deg",
+                                                    "type": "float"
+                                                  },
+                                                  "split_val": 1.2
+                                                }
+                                              }
+                                            },
+                                            "class_dist": {
+                                              "negative": 12,
+                                              "positive": 7
+                                            },
+                                            "class_string": "negative",
+                                            "decision_tree_rule": {
+                                              "split_attribute": {
+                                                "attr": {
+                                                  "precision": 6
+                                                },
+                                                "name": "lighting_lux",
+                                                "type": "float"
+                                              },
+                                              "split_val": 272.7
+                                            }
+                                          },
+                                          "1": {
+                                            "node_type": 1,
+                                            "children": null,
+                                            "class_dist": {
+                                              "negative": 5
+                                            },
+                                            "class_string": "negative",
+                                            "decision_tree_rule": {
+                                              "split_attribute": "unknown",
+                                              "split_val": 0
+                                            }
+                                          }
+                                        },
+                                        "class_dist": {
+                                          "negative": 17,
+                                          "positive": 7
+                                        },
+                                        "class_string": "negative",
+                                        "decision_tree_rule": {
+                                          "split_attribute": {
+                                            "attr": {
+                                              "precision": 6
+                                            },
+                                            "name": "sample_pH",
+                                            "type": "float"
+                                          },
+                                          "split_val": 7.57
+                                        }
+                                      }
+                                    },
+                                    "class_dist": {
+                                      "negative": 17,
+                                      "positive": 11
+                                    },
+                                    "class_string": "negative",
+                                    "decision_tree_rule": {
+                                      "split_attribute": {
+                                        "attr": {
+                                          "precision": 6
+                                        },
+                                        "name": "ambient_T_C",
+                                        "type": "float"
+                                      },
+                                      "split_val": 20.8
+                                    }
+                                  }
+                                },
+                                "class_dist": {
+                                  "negative": 17,
+                                  "positive": 16
+                                },
+                                "class_string": "negative",
+                                "decision_tree_rule": {
+                                  "split_attribute": {
+                                    "attr": {
+                                      "precision": 6
+                                    },
+                                    "name": "incerteza_estimativa_ppb",
+                                    "type": "float"
+                                  },
+                                  "split_val": 1.505
+                                }
+                              }
+                            },
+                            "class_dist": {
+                              "negative": 17,
+                              "positive": 23
+                            },
+                            "class_string": "positive",
+                            "decision_tree_rule": {
+                              "split_attribute": {
+                                "attr": {
+                                  "precision": 6
+                                },
+                                "name": "tempo_transporte_horas",
+                                "type": "float"
+                              },
+                              "split_val": 4.195
+                            }
+                          }
+                        },
+                        "class_dist": {
+                          "negative": 27,
+                          "positive": 92
+                        },
+                        "class_string": "positive",
+                        "decision_tree_rule": {
+                          "split_attribute": {
+                            "attr": {
+                              "precision": 6
+                            },
+                            "name": "ambient_RH_pct",
+                            "type": "float"
+                          },
+                          "split_val": 68.80000000000001
+                        }
+                      },
+                      "1": {
+                        "node_type": 2,
+                        "children": {
+                          "0": {
+                            "node_type": 2,
+                            "children": {
+                              "0": {
+                                "node_type": 1,
+                                "children": null,
+                                "class_dist": {
+                                  "positive": 6
+                                },
+                                "class_string": "positive",
+                                "decision_tree_rule": {
+                                  "split_attribute": "unknown",
+                                  "split_val": 0
+                                }
+                              },
+                              "1": {
+                                "node_type": 1,
+                                "children": null,
+                                "class_dist": {
+                                  "invalid": 1
+                                },
+                                "class_string": "invalid",
+                                "decision_tree_rule": {
+                                  "split_attribute": "unknown",
+                                  "split_val": 0
+                                }
+                              }
+                            },
+                            "class_dist": {
+                              "invalid": 1,
+                              "positive": 6
+                            },
+                            "class_string": "positive",
+                            "decision_tree_rule": {
+                              "split_attribute": {
+                                "attr": {
+                                  "precision": 6
+                                },
+                                "name": "time_since_sampling_min",
+                                "type": "float"
+                              },
+                              "split_val": 74.9
+                            }
+                          },
+                          "1": {
+                            "node_type": 2,
+                            "children": {
+                              "0": {
+                                "node_type": 2,
+                                "children": {
+                                  "0": {
+                                    "node_type": 1,
+                                    "children": null,
+                                    "class_dist": {
+                                      "positive": 302
+                                    },
+                                    "class_string": "positive",
+                                    "decision_tree_rule": {
+                                      "split_attribute": "unknown",
+                                      "split_val": 0
+                                    }
+                                  },
+                                  "1": {
+                                    "node_type": 2,
+                                    "children": {
+                                      "0": {
+                                        "node_type": 1,
+                                        "children": null,
+                                        "class_dist": {
+                                          "positive": 14
+                                        },
+                                        "class_string": "positive",
+                                        "decision_tree_rule": {
+                                          "split_attribute": "unknown",
+                                          "split_val": 0
+                                        }
+                                      },
+                                      "1": {
+                                        "node_type": 1,
+                                        "children": null,
+                                        "class_dist": {
+                                          "negative": 1
+                                        },
+                                        "class_string": "negative",
+                                        "decision_tree_rule": {
+                                          "split_attribute": "unknown",
+                                          "split_val": 0
+                                        }
+                                      }
+                                    },
+                                    "class_dist": {
+                                      "negative": 1,
+                                      "positive": 14
+                                    },
+                                    "class_string": "positive",
+                                    "decision_tree_rule": {
+                                      "split_attribute": {
+                                        "attr": {
+                                          "precision": 6
+                                        },
+                                        "name": "ambient_RH_pct",
+                                        "type": "float"
+                                      },
+                                      "split_val": 74.05000000000001
+                                    }
+                                  }
+                                },
+                                "class_dist": {
+                                  "negative": 1,
+                                  "positive": 316
+                                },
+                                "class_string": "positive",
+                                "decision_tree_rule": {
+                                  "split_attribute": {
+                                    "attr": {
+                                      "precision": 6
+                                    },
+                                    "name": "tilt_deg",
+                                    "type": "float"
+                                  },
+                                  "split_val": 6
+                                }
+                              },
+                              "1": {
+                                "node_type": 2,
+                                "children": {
+                                  "0": {
+                                    "node_type": 1,
+                                    "children": null,
+                                    "class_dist": {
+                                      "negative": 1
+                                    },
+                                    "class_string": "negative",
+                                    "decision_tree_rule": {
+                                      "split_attribute": "unknown",
+                                      "split_val": 0
+                                    }
+                                  },
+                                  "1": {
+                                    "node_type": 1,
+                                    "children": null,
+                                    "class_dist": {
+                                      "positive": 3
+                                    },
+                                    "class_string": "positive",
+                                    "decision_tree_rule": {
+                                      "split_attribute": "unknown",
+                                      "split_val": 0
+                                    }
+                                  }
+                                },
+                                "class_dist": {
+                                  "negative": 1,
+                                  "positive": 3
+                                },
+                                "class_string": "positive",
+                                "decision_tree_rule": {
+                                  "split_attribute": {
+                                    "attr": {
+                                      "precision": 6
+                                    },
+                                    "name": "ambient_RH_pct",
+                                    "type": "float"
+                                  },
+                                  "split_val": 41.85
+                                }
+                              }
+                            },
+                            "class_dist": {
+                              "negative": 2,
+                              "positive": 319
+                            },
+                            "class_string": "positive",
+                            "decision_tree_rule": {
+                              "split_attribute": {
+                                "attr": {
+                                  "precision": 6
+                                },
+                                "name": "tempo_transporte_horas",
+                                "type": "float"
+                              },
+                              "split_val": 27.619999999999997
+                            }
+                          }
+                        },
+                        "class_dist": {
+                          "invalid": 1,
+                          "negative": 2,
+                          "positive": 325
+                        },
+                        "class_string": "positive",
+                        "decision_tree_rule": {
+                          "split_attribute": {
+                            "attr": {
+                              "precision": 6
+                            },
+                            "name": "lon",
+                            "type": "float"
+                          },
+                          "split_val": -43.402930999999995
+                        }
+                      }
+                    },
+                    "class_dist": {
+                      "invalid": 1,
+                      "negative": 29,
+                      "positive": 417
+                    },
+                    "class_string": "positive",
+                    "decision_tree_rule": {
+                      "split_attribute": {
+                        "attr": {
+                          "precision": 6
+                        },
+                        "name": "estimated_concentration_ppb",
+                        "type": "float"
+                      },
+                      "split_val": 27.674999999999997
+                    }
+                  }
+                },
+                "class_dist": {
+                  "invalid": 10,
+                  "negative": 29,
+                  "positive": 417
+                },
+                "class_string": "positive",
+                "decision_tree_rule": {
+                  "split_attribute": {
+                    "attr": {
+                      "precision": 6
+                    },
+                    "name": "sample_volume_uL",
+                    "type": "float"
+                  },
+                  "split_val": 49.95
+                }
+              }
+            },
+            "class_dist": {
+              "invalid": 22,
+              "negative": 29,
+              "positive": 417
+            },
+            "class_string": "positive",
+            "decision_tree_rule": {
+              "split_attribute": {
+                "attr": {
+                  "precision": 6
+                },
+                "name": "time_to_migrate_s",
+                "type": "float"
+              },
+              "split_val": 179.14999999999998
+            }
+          }
+        },
+        "class_dist": {
+          "invalid": 41,
+          "negative": 29,
+          "positive": 417
+        },
+        "class_string": "positive",
+        "decision_tree_rule": {
+          "split_attribute": {
+            "attr": {
+              "precision": 6
+            },
+            "name": "control_line_ok",
+            "type": "float"
+          },
+          "split_val": 0.5
+        }
+      }
+    },
+    "class_dist": {
+      "invalid": 55,
+      "negative": 332,
+      "positive": 423
+    },
+    "class_string": "positive",
+    "decision_tree_rule": {
+      "split_attribute": {
+        "attr": {
+          "precision": 6
+        },
+        "name": "distance_mm",
+        "type": "float"
+      },
+      "split_val": 20.240000000000002
+    }
+  },
+  "PruneSplit": 0.1,
+  "Rule": {}
+}

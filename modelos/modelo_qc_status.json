@@ -1,0 +1,1566 @@
+{
+  "TrainingData": null,
+  "Root": {
+    "node_type": 2,
+    "children": {
+      "0": {
+        "node_type": 1,
+        "children": null,
+        "class_dist": {
+          "fail": 35
+        },
+        "class_string": "fail",
+        "decision_tree_rule": {
+          "split_attribute": "unknown",
+          "split_val": 0
+        }
+      },
+      "1": {
+        "node_type": 2,
+        "children": {
+          "0": {
+            "node_type": 1,
+            "children": null,
+            "class_dist": {
+              "fail": 33
+            },
+            "class_string": "fail",
+            "decision_tree_rule": {
+              "split_attribute": "unknown",
+              "split_val": 0
+            }
+          },
+          "1": {
+            "node_type": 2,
+            "children": {
+              "0": {
+                "node_type": 2,
+                "children": {
+                  "0": {
+                    "node_type": 2,
+                    "children": {
+                      "0": {
+                        "node_type": 2,
+                        "children": {
+                          "0": {
+                            "node_type": 1,
+                            "children": null,
+                            "class_dist": {
+                              "fail": 2
+                            },
+                            "class_string": "fail",
+                            "decision_tree_rule": {
+                              "split_attribute": "unknown",
+                              "split_val": 0
+                            }
+                          },
+                          "1": {
+                            "node_type": 1,
+                            "children": null,
+                            "class_dist": {
+                              "warn": 10
+                            },
+                            "class_string": "warn",
+                            "decision_tree_rule": {
+                              "split_attribute": "unknown",
+                              "split_val": 0
+                            }
+                          }
+                        },
+                        "class_dist": {
+                          "fail": 2,
+                          "warn": 10
+                        },
+                        "class_string": "warn",
+                        "decision_tree_rule": {
+                          "split_attribute": {
+                            "attr": {
+                              "precision": 6
+                            },
+                            "name": "sample_temp_C",
+                            "type": "float"
+                          },
+                          "split_val": 19.950000000000003
+                        }
+                      },
+                      "1": {
+                        "node_type": 2,
+                        "children": {
+                          "0": {
+                            "node_type": 2,
+                            "children": {
+                              "0": {
+                                "node_type": 1,
+                                "children": null,
+                                "class_dist": {
+                                  "ok": 2
+                                },
+                                "class_string": "ok",
+                                "decision_tree_rule": {
+                                  "split_attribute": "unknown",
+                                  "split_val": 0
+                                }
+                              },
+                              "1": {
+                                "node_type": 1,
+                                "children": null,
+                                "class_dist": {
+                                  "warn": 8
+                                },
+                                "class_string": "warn",
+                                "decision_tree_rule": {
+                                  "split_attribute": "unknown",
+                                  "split_val": 0
+                                }
+                              }
+                            },
+                            "class_dist": {
+                              "ok": 2,
+                              "warn": 8
+                            },
+                            "class_string": "warn",
+                            "decision_tree_rule": {
+                              "split_attribute": {
+                                "attr": {
+                                  "precision": 6
+                                },
+                                "name": "preincubation_time_s",
+                                "type": "float"
+                              },
+                              "split_val": 20.700000000000003
+                            }
+                          },
+                          "1": {
+                            "node_type": 2,
+                            "children": {
+                              "0": {
+                                "node_type": 2,
+                                "children": {
+                                  "0": {
+                                    "node_type": 2,
+                                    "children": {
+                                      "0": {
+                                        "node_type": 1,
+                                        "children": null,
+                                        "class_dist": {
+                                          "warn": 3
+                                        },
+                                        "class_string": "warn",
+                                        "decision_tree_rule": {
+                                          "split_attribute": "unknown",
+                                          "split_val": 0
+                                        }
+                                      },
+                                      "1": {
+                                        "node_type": 2,
+                                        "children": {
+                                          "0": {
+                                            "node_type": 2,
+                                            "children": {
+                                              "0": {
+                                                "node_type": 2,
+                                                "children": {
+                                                  "0": {
+                                                    "node_type": 2,
+                                                    "children": {
+                                                      "0": {
+                                                        "node_type": 1,
+                                                        "children": null,
+                                                        "class_dist": {
+                                                          "ok": 15
+                                                        },
+                                                        "class_string": "ok",
+                                                        "decision_tree_rule": {
+                                                          "split_attribute": "unknown",
+                                                          "split_val": 0
+                                                        }
+                                                      },
+                                                      "1": {
+                                                        "node_type": 2,
+                                                        "children": {
+                                                          "0": {
+                                                            "node_type": 2,
+                                                            "children": {
+                                                              "0": {
+                                                                "node_type": 1,
+                                                                "children": null,
+                                                                "class_dist": {
+                                                                  "ok": 1
+                                                                },
+                                                                "class_string": "ok",
+                                                                "decision_tree_rule": {
+                                                                  "split_attribute": "unknown",
+                                                                  "split_val": 0
+                                                                }
+                                                              },
+                                                              "1": {
+                                                                "node_type": 1,
+                                                                "children": null,
+                                                                "class_dist": {
+                                                                  "warn": 3
+                                                                },
+                                                                "class_string": "warn",
+                                                                "decision_tree_rule": {
+                                                                  "split_attribute": "unknown",
+                                                                  "split_val": 0
+                                                                }
+                                                              }
+                                                            },
+                                                            "class_dist": {
+                                                              "ok": 1,
+                                                              "warn": 3
+                                                            },
+                                                            "class_string": "warn",
+                                                            "decision_tree_rule": {
+                                                              "split_attribute": {
+                                                                "attr": {
+                                                                  "precision": 6
+                                                                },
+                                                                "name": "sample_temp_C",
+                                                                "type": "float"
+                                                              },
+                                                              "split_val": 19.049999999999997
+                                                            }
+                                                          },
+                                                          "1": {
+                                                            "node_type": 1,
+                                                            "children": null,
+                                                            "class_dist": {
+                                                              "ok": 3
+                                                            },
+                                                            "class_string": "ok",
+                                                            "decision_tree_rule": {
+                                                              "split_attribute": "unknown",
+                                                              "split_val": 0
+                                                            }
+                                                          }
+                                                        },
+                                                        "class_dist": {
+                                                          "ok": 4,
+                                                          "warn": 3
+                                                        },
+                                                        "class_string": "ok",
+                                                        "decision_tree_rule": {
+                                                          "split_attribute": {
+                                                            "attr": {
+                                                              "precision": 6
+                                                            },
+                                                            "name": "sample_turbidity_NTU",
+                                                            "type": "float"
+                                                          },
+                                                          "split_val": 19.950000000000003
+                                                        }
+                                                      }
+                                                    },
+                                                    "class_dist": {
+                                                      "ok": 19,
+                                                      "warn": 3
+                                                    },
+                                                    "class_string": "ok",
+                                                    "decision_tree_rule": {
+                                                      "split_attribute": {
+                                                        "attr": {
+                                                          "precision": 6
+                                                        },
+                                                        "name": "incerteza_estimativa_ppb",
+                                                        "type": "float"
+                                                      },
+                                                      "split_val": 3.6950000000000003
+                                                    }
+                                                  },
+                                                  "1": {
+                                                    "node_type": 2,
+                                                    "children": {
+                                                      "0": {
+                                                        "node_type": 2,
+                                                        "children": {
+                                                          "0": {
+                                                            "node_type": 2,
+                                                            "children": {
+                                                              "0": {
+                                                                "node_type": 1,
+                                                                "children": null,
+                                                                "class_dist": {
+                                                                  "warn": 1
+                                                                },
+                                                                "class_string": "warn",
+                                                                "decision_tree_rule": {
+                                                                  "split_attribute": "unknown",
+                                                                  "split_val": 0
+                                                                }
+                                                              },
+                                                              "1": {
+                                                                "node_type": 1,
+                                                                "children": null,
+                                                                "class_dist": {
+                                                                  "ok": 4
+                                                                },
+                                                                "class_string": "ok",
+                                                                "decision_tree_rule": {
+                                                                  "split_attribute": "unknown",
+                                                                  "split_val": 0
+                                                                }
+                                                              }
+                                                            },
+                                                            "class_dist": {
+                                                              "ok": 4,
+                                                              "warn": 1
+                                                            },
+                                                            "class_string": "ok",
+                                                            "decision_tree_rule": {
+                                                              "split_attribute": {
+                                                                "attr": {
+                                                                  "precision": 6
+                                                                },
+                                                                "name": "distance_mm",
+                                                                "type": "float"
+                                                              },
+                                                              "split_val": 18.835
+                                                            }
+                                                          },
+                                                          "1": {
+                                                            "node_type": 1,
+                                                            "children": null,
+                                                            "class_dist": {
+                                                              "ok": 113
+                                                            },
+                                                            "class_string": "ok",
+                                                            "decision_tree_rule": {
+                                                              "split_attribute": "unknown",
+                                                              "split_val": 0
+                                                            }
+                                                          }
+                                                        },
+                                                        "class_dist": {
+                                                          "ok": 117,
+                                                          "warn": 1
+                                                        },
+                                                        "class_string": "ok",
+                                                        "decision_tree_rule": {
+                                                          "split_attribute": {
+                                                            "attr": {
+                                                              "precision": 6
+                                                            },
+                                                            "name": "sample_temp_C",
+                                                            "type": "float"
+                                                          },
+                                                          "split_val": 16.15
+                                                        }
+                                                      },
+                                                      "1": {
+                                                        "node_type": 2,
+                                                        "children": {
+                                                          "0": {
+                                                            "node_type": 1,
+                                                            "children": null,
+                                                            "class_dist": {
+                                                              "ok": 41
+                                                            },
+                                                            "class_string": "ok",
+                                                            "decision_tree_rule": {
+                                                              "split_attribute": "unknown",
+                                                              "split_val": 0
+                                                            }
+                                                          },
+                                                          "1": {
+                                                            "node_type": 2,
+                                                            "children": {
+                                                              "0": {
+                                                                "node_type": 2,
+                                                                "children": {
+                                                                  "0": {
+                                                                    "node_type": 1,
+                                                                    "children": null,
+                                                                    "class_dist": {
+                                                                      "warn": 1
+                                                                    },
+                                                                    "class_string": "warn",
+                                                                    "decision_tree_rule": {
+                                                                      "split_attribute": "unknown",
+                                                                      "split_val": 0
+                                                                    }
+                                                                  },
+                                                                  "1": {
+                                                                    "node_type": 2,
+                                                                    "children": {
+                                                                      "0": {
+                                                                        "node_type": 2,
+                                                                        "children": {
+                                                                          "0": {
+                                                                            "node_type": 1,
+                                                                            "children": null,
+                                                                            "class_dist": {
+                                                                              "warn": 1
+                                                                            },
+                                                                            "class_string": "warn",
+                                                                            "decision_tree_rule": {
+                                                                              "split_attribute": "unknown",
+                                                                              "split_val": 0
+                                                                            }
+                                                                          },
+                                                                          "1": {
+                                                                            "node_type": 1,
+                                                                            "children": null,
+                                                                            "class_dist": {
+                                                                              "ok": 2
+                                                                            },
+                                                                            "class_string": "ok",
+                                                                            "decision_tree_rule": {
+                                                                              "split_attribute": "unknown",
+                                                                              "split_val": 0
+                                                                            }
+                                                                          }
+                                                                        },
+                                                                        "class_dist": {
+                                                                          "ok": 2,
+                                                                          "warn": 1
+                                                                        },
+                                                                        "class_string": "ok",
+                                                                        "decision_tree_rule": {
+                                                                          "split_attribute": {
+                                                                            "attr": {
+                                                                              "precision": 6
+                                                                            },
+                                                                            "name": "incerteza_estimativa_ppb",
+                                                                            "type": "float"
+                                                                          },
+                                                                          "split_val": 2.5999999999999996
+                                                                        }
+                                                                      },
+                                                                      "1": {
+                                                                        "node_type": 2,
+                                                                        "children": {
+                                                                          "0": {
+                                                                            "node_type": 2,
+                                                                            "children": {
+                                                                              "0": {
+                                                                                "node_type": 2,
+                                                                                "children": {
+                                                                                  "0": {
+                                                                                    "node_type": 1,
+                                                                                    "children": null,
+                                                                                    "class_dist": {
+                                                                                      "ok": 22,
+                                                                                      "warn": 2
+                                                                                    },
+                                                                                    "class_string": "ok",
+                                                                                    "decision_tree_rule": {
+                                                                                      "split_attribute": "unknown",
+                                                                                      "split_val": 0
+                                                                                    }
+                                                                                  },
+                                                                                  "1": {
+                                                                                    "node_type": 1,
+                                                                                    "children": null,
+                                                                                    "class_dist": {
+                                                                                      "ok": 5
+                                                                                    },
+                                                                                    "class_string": "ok",
+                                                                                    "decision_tree_rule": {
+                                                                                      "split_attribute": "unknown",
+                                                                                      "split_val": 0
+                                                                                    }
+                                                                                  }
+                                                                                },
+                                                                                "class_dist": {
+                                                                                  "ok": 27,
+                                                                                  "warn": 2
+                                                                                },
+                                                                                "class_string": "ok",
+                                                                                "decision_tree_rule": {
+                                                                                  "split_attribute": {
+                                                                                    "attr": {
+                                                                                      "precision": 6
+                                                                                    },
+                                                                                    "name": "image_blur_score",
+                                                                                    "type": "float"
+                                                                                  },
+                                                                                  "split_val": 0.0545
+                                                                                }
+                                                                              },
+                                                                              "1": {
+                                                                                "node_type": 2,
+                                                                                "children": {
+                                                                                  "0": {
+                                                                                    "node_type": 1,
+                                                                                    "children": null,
+                                                                                    "class_dist": {
+                                                                                      "ok": 1
+                                                                                    },
+                                                                                    "class_string": "ok",
+                                                                                    "decision_tree_rule": {
+                                                                                      "split_attribute": "unknown",
+                                                                                      "split_val": 0
+                                                                                    }
+                                                                                  },
+                                                                                  "1": {
+                                                                                    "node_type": 1,
+                                                                                    "children": null,
+                                                                                    "class_dist": {
+                                                                                      "ok": 1,
+                                                                                      "warn": 1
+                                                                                    },
+                                                                                    "class_string": "ok",
+                                                                                    "decision_tree_rule": {
+                                                                                      "split_attribute": "unknown",
+                                                                                      "split_val": 0
+                                                                                    }
+                                                                                  }
+                                                                                },
+                                                                                "class_dist": {
+                                                                                  "ok": 2,
+                                                                                  "warn": 1
+                                                                                },
+                                                                                "class_string": "ok",
+                                                                                "decision_tree_rule": {
+                                                                                  "split_attribute": {
+                                                                                    "attr": {
+                                                                                      "precision": 6
+                                                                                    },
+                                                                                    "name": "lat",
+                                                                                    "type": "float"
+                                                                                  },
+                                                                                  "split_val": -11.4870615
+                                                                                }
+                                                                              }
+                                                                            },
+                                                                            "class_dist": {
+                                                                              "ok": 29,
+                                                                              "warn": 3
+                                                                            },
+                                                                            "class_string": "ok",
+                                                                            "decision_tree_rule": {
+                                                                              "split_attribute": {
+                                                                                "attr": {
+                                                                                  "precision": 6
+                                                                                },
+                                                                                "name": "estimated_concentration_ppb",
+                                                                                "type": "float"
+                                                                              },
+                                                                              "split_val": 16.05
+                                                                            }
+                                                                          },
+                                                                          "1": {
+                                                                            "node_type": 1,
+                                                                            "children": null,
+                                                                            "class_dist": {
+                                                                              "ok": 18
+                                                                            },
+                                                                            "class_string": "ok",
+                                                                            "decision_tree_rule": {
+                                                                              "split_attribute": "unknown",
+                                                                              "split_val": 0
+                                                                            }
+                                                                          }
+                                                                        },
+                                                                        "class_dist": {
+                                                                          "ok": 47,
+                                                                          "warn": 3
+                                                                        },
+                                                                        "class_string": "ok",
+                                                                        "decision_tree_rule": {
+                                                                          "split_attribute": {
+                                                                            "attr": {
+                                                                              "precision": 6
+                                                                            },
+                                                                            "name": "incerteza_estimativa_ppb",
+                                                                            "type": "float"
+                                                                          },
+                                                                          "split_val": 1.85
+                                                                        }
+                                                                      }
+                                                                    },
+                                                                    "class_dist": {
+                                                                      "ok": 49,
+                                                                      "warn": 4
+                                                                    },
+                                                                    "class_string": "ok",
+                                                                    "decision_tree_rule": {
+                                                                      "split_attribute": {
+                                                                        "attr": {
+                                                                          "precision": 6
+                                                                        },
+                                                                        "name": "time_since_sampling_min",
+                                                                        "type": "float"
+                                                                      },
+                                                                      "split_val": 6.75
+                                                                    }
+                                                                  }
+                                                                },
+                                                                "class_dist": {
+                                                                  "ok": 49,
+                                                                  "warn": 5
+                                                                },
+                                                                "class_string": "ok",
+                                                                "decision_tree_rule": {
+                                                                  "split_attribute": {
+                                                                    "attr": {
+                                                                      "precision": 6
+                                                                    },
+                                                                    "name": "time_to_migrate_s",
+                                                                    "type": "float"
+                                                                  },
+                                                                  "split_val": 200.8
+                                                                }
+                                                              },
+                                                              "1": {
+                                                                "node_type": 2,
+                                                                "children": {
+                                                                  "0": {
+                                                                    "node_type": 1,
+                                                                    "children": null,
+                                                                    "class_dist": {
+                                                                      "ok": 46
+                                                                    },
+                                                                    "class_string": "ok",
+                                                                    "decision_tree_rule": {
+                                                                      "split_attribute": "unknown",
+                                                                      "split_val": 0
+                                                                    }
+                                                                  },
+                                                                  "1": {
+                                                                    "node_type": 2,
+                                                                    "children": {
+                                                                      "0": {
+                                                                        "node_type": 2,
+                                                                        "children": {
+                                                                          "0": {
+                                                                            "node_type": 2,
+                                                                            "children": {
+                                                                              "0": {
+                                                                                "node_type": 1,
+                                                                                "children": null,
+                                                                                "class_dist": {
+                                                                                  "warn": 1
+                                                                                },
+                                                                                "class_string": "warn",
+                                                                                "decision_tree_rule": {
+                                                                                  "split_attribute": "unknown",
+                                                                                  "split_val": 0
+                                                                                }
+                                                                              },
+                                                                              "1": {
+                                                                                "node_type": 1,
+                                                                                "children": null,
+                                                                                "class_dist": {
+                                                                                  "ok": 1
+                                                                                },
+                                                                                "class_string": "ok",
+                                                                                "decision_tree_rule": {
+                                                                                  "split_attribute": "unknown",
+                                                                                  "split_val": 0
+                                                                                }
+                                                                              }
+                                                                            },
+                                                                            "class_dist": {
+                                                                              "ok": 1,
+                                                                              "warn": 1
+                                                                            },
+                                                                            "class_string": "warn",
+                                                                            "decision_tree_rule": {
+                                                                              "split_attribute": {
+                                                                                "attr": {
+                                                                                  "precision": 6
+                                                                                },
+                                                                                "name": "image_blur_score",
+                                                                                "type": "float"
+                                                                              },
+                                                                              "split_val": 0.0965
+                                                                            }
+                                                                          },
+                                                                          "1": {
+                                                                            "node_type": 2,
+                                                                            "children": {
+                                                                              "0": {
+                                                                                "node_type": 2,
+                                                                                "children": {
+                                                                                  "0": {
+                                                                                    "node_type": 1,
+                                                                                    "children": null,
+                                                                                    "class_dist": {
+                                                                                      "ok": 43,
+                                                                                      "warn": 3
+                                                                                    },
+                                                                                    "class_string": "ok",
+                                                                                    "decision_tree_rule": {
+                                                                                      "split_attribute": "unknown",
+                                                                                      "split_val": 0
+                                                                                    }
+                                                                                  },
+                                                                                  "1": {
+                                                                                    "node_type": 1,
+                                                                                    "children": null,
+                                                                                    "class_dist": {
+                                                                                      "ok": 10,
+                                                                                      "warn": 1
+                                                                                    },
+                                                                                    "class_string": "ok",
+                                                                                    "decision_tree_rule": {
+                                                                                      "split_attribute": "unknown",
+                                                                                      "split_val": 0
+                                                                                    }
+                                                                                  }
+                                                                                },
+                                                                                "class_dist": {
+                                                                                  "ok": 53,
+                                                                                  "warn": 4
+                                                                                },
+                                                                                "class_string": "ok",
+                                                                                "decision_tree_rule": {
+                                                                                  "split_attribute": {
+                                                                                    "attr": {
+                                                                                      "precision": 6
+                                                                                    },
+                                                                                    "name": "image_blur_score",
+                                                                                    "type": "float"
+                                                                                  },
+                                                                                  "split_val": 0.0235
+                                                                                }
+                                                                              },
+                                                                              "1": {
+                                                                                "node_type": 1,
+                                                                                "children": null,
+                                                                                "class_dist": {
+                                                                                  "ok": 23
+                                                                                },
+                                                                                "class_string": "ok",
+                                                                                "decision_tree_rule": {
+                                                                                  "split_attribute": "unknown",
+                                                                                  "split_val": 0
+                                                                                }
+                                                                              }
+                                                                            },
+                                                                            "class_dist": {
+                                                                              "ok": 76,
+                                                                              "warn": 4
+                                                                            },
+                                                                            "class_string": "ok",
+                                                                            "decision_tree_rule": {
+                                                                              "split_attribute": {
+                                                                                "attr": {
+                                                                                  "precision": 6
+                                                                                },
+                                                                                "name": "incerteza_estimativa_ppb",
+                                                                                "type": "float"
+                                                                              },
+                                                                              "split_val": 5.19
+                                                                            }
+                                                                          }
+                                                                        },
+                                                                        "class_dist": {
+                                                                          "ok": 77,
+                                                                          "warn": 5
+                                                                        },
+                                                                        "class_string": "ok",
+                                                                        "decision_tree_rule": {
+                                                                          "split_attribute": {
+                                                                            "attr": {
+                                                                              "precision": 6
+                                                                            },
+                                                                            "name": "time_since_sampling_min",
+                                                                            "type": "float"
+                                                                          },
+                                                                          "split_val": 11.600000000000001
+                                                                        }
+                                                                      },
+                                                                      "1": {
+                                                                        "node_type": 1,
+                                                                        "children": null,
+                                                                        "class_dist": {
+                                                                          "ok": 38
+                                                                        },
+                                                                        "class_string": "ok",
+                                                                        "decision_tree_rule": {
+                                                                          "split_attribute": "unknown",
+                                                                          "split_val": 0
+                                                                        }
+                                                                      }
+                                                                    },
+                                                                    "class_dist": {
+                                                                      "ok": 115,
+                                                                      "warn": 5
+                                                                    },
+                                                                    "class_string": "ok",
+                                                                    "decision_tree_rule": {
+                                                                      "split_attribute": {
+                                                                        "attr": {
+                                                                          "precision": 6
+                                                                        },
+                                                                        "name": "time_to_migrate_s",
+                                                                        "type": "float"
+                                                                      },
+                                                                      "split_val": 452.4
+                                                                    }
+                                                                  }
+                                                                },
+                                                                "class_dist": {
+                                                                  "ok": 161,
+                                                                  "warn": 5
+                                                                },
+                                                                "class_string": "ok",
+                                                                "decision_tree_rule": {
+                                                                  "split_attribute": {
+                                                                    "attr": {
+                                                                      "precision": 6
+                                                                    },
+                                                                    "name": "estimated_concentration_ppb",
+                                                                    "type": "float"
+                                                                  },
+                                                                  "split_val": 25.795
+                                                                }
+                                                              }
+                                                            },
+                                                            "class_dist": {
+                                                              "ok": 210,
+                                                              "warn": 10
+                                                            },
+                                                            "class_string": "ok",
+                                                            "decision_tree_rule": {
+                                                              "split_attribute": {
+                                                                "attr": {
+                                                                  "precision": 6
+                                                                },
+                                                                "name": "distance_mm",
+                                                                "type": "float"
+                                                              },
+                                                              "split_val": 17.869999999999997
+                                                            }
+                                                          }
+                                                        },
+                                                        "class_dist": {
+                                                          "ok": 251,
+                                                          "warn": 10
+                                                        },
+                                                        "class_string": "ok",
+                                                        "decision_tree_rule": {
+                                                          "split_attribute": {
+                                                            "attr": {
+                                                              "precision": 6
+                                                            },
+                                                            "name": "sample_temp_C",
+                                                            "type": "float"
+                                                          },
+                                                          "split_val": 18.2
+                                                        }
+                                                      }
+                                                    },
+                                                    "class_dist": {
+                                                      "ok": 368,
+                                                      "warn": 11
+                                                    },
+                                                    "class_string": "ok",
+                                                    "decision_tree_rule": {
+                                                      "split_attribute": {
+                                                        "attr": {
+                                                          "precision": 6
+                                                        },
+                                                        "name": "sample_turbidity_NTU",
+                                                        "type": "float"
+                                                      },
+                                                      "split_val": 12.1
+                                                    }
+                                                  }
+                                                },
+                                                "class_dist": {
+                                                  "ok": 387,
+                                                  "warn": 14
+                                                },
+                                                "class_string": "ok",
+                                                "decision_tree_rule": {
+                                                  "split_attribute": {
+                                                    "attr": {
+                                                      "precision": 6
+                                                    },
+                                                    "name": "lon",
+                                                    "type": "float"
+                                                  },
+                                                  "split_val": -43.233831499999994
+                                                }
+                                              },
+                                              "1": {
+                                                "node_type": 2,
+                                                "children": {
+                                                  "0": {
+                                                    "node_type": 1,
+                                                    "children": null,
+                                                    "class_dist": {
+                                                      "warn": 2
+                                                    },
+                                                    "class_string": "warn",
+                                                    "decision_tree_rule": {
+                                                      "split_attribute": "unknown",
+                                                      "split_val": 0
+                                                    }
+                                                  },
+                                                  "1": {
+                                                    "node_type": 1,
+                                                    "children": null,
+                                                    "class_dist": {
+                                                      "ok": 5
+                                                    },
+                                                    "class_string": "ok",
+                                                    "decision_tree_rule": {
+                                                      "split_attribute": "unknown",
+                                                      "split_val": 0
+                                                    }
+                                                  }
+                                                },
+                                                "class_dist": {
+                                                  "ok": 5,
+                                                  "warn": 2
+                                                },
+                                                "class_string": "ok",
+                                                "decision_tree_rule": {
+                                                  "split_attribute": {
+                                                    "attr": {
+                                                      "precision": 6
+                                                    },
+                                                    "name": "sample_temp_C",
+                                                    "type": "float"
+                                                  },
+                                                  "split_val": 25.200000000000003
+                                                }
+                                              }
+                                            },
+                                            "class_dist": {
+                                              "ok": 392,
+                                              "warn": 16
+                                            },
+                                            "class_string": "ok",
+                                            "decision_tree_rule": {
+                                              "split_attribute": {
+                                                "attr": {
+                                                  "precision": 6
+                                                },
+                                                "name": "sample_volume_uL",
+                                                "type": "float"
+                                              },
+                                              "split_val": 90.1
+                                            }
+                                          },
+                                          "1": {
+                                            "node_type": 2,
+                                            "children": {
+                                              "0": {
+                                                "node_type": 1,
+                                                "children": null,
+                                                "class_dist": {
+                                                  "ok": 17
+                                                },
+                                                "class_string": "ok",
+                                                "decision_tree_rule": {
+                                                  "split_attribute": "unknown",
+                                                  "split_val": 0
+                                                }
+                                              },
+                                              "1": {
+                                                "node_type": 2,
+                                                "children": {
+                                                  "0": {
+                                                    "node_type": 2,
+                                                    "children": {
+                                                      "0": {
+                                                        "node_type": 2,
+                                                        "children": {
+                                                          "0": {
+                                                            "node_type": 2,
+                                                            "children": {
+                                                              "0": {
+                                                                "node_type": 1,
+                                                                "children": null,
+                                                                "class_dist": {
+                                                                  "ok": 1
+                                                                },
+                                                                "class_string": "ok",
+                                                                "decision_tree_rule": {
+                                                                  "split_attribute": "unknown",
+                                                                  "split_val": 0
+                                                                }
+                                                              },
+                                                              "1": {
+                                                                "node_type": 1,
+                                                                "children": null,
+                                                                "class_dist": {
+                                                                  "warn": 4
+                                                                },
+                                                                "class_string": "warn",
+                                                                "decision_tree_rule": {
+                                                                  "split_attribute": "unknown",
+                                                                  "split_val": 0
+                                                                }
+                                                              }
+                                                            },
+                                                            "class_dist": {
+                                                              "ok": 1,
+                                                              "warn": 4
+                                                            },
+                                                            "class_string": "warn",
+                                                            "decision_tree_rule": {
+                                                              "split_attribute": {
+                                                                "attr": {
+                                                                  "precision": 6
+                                                                },
+                                                                "name": "lat",
+                                                                "type": "float"
+                                                              },
+                                                              "split_val": -11.4908645
+                                                            }
+                                                          },
+                                                          "1": {
+                                                            "node_type": 1,
+                                                            "children": null,
+                                                            "class_dist": {
+                                                              "ok": 1
+                                                            },
+                                                            "class_string": "ok",
+                                                            "decision_tree_rule": {
+                                                              "split_attribute": "unknown",
+                                                              "split_val": 0
+                                                            }
+                                                          }
+                                                        },
+                                                        "class_dist": {
+                                                          "ok": 2,
+                                                          "warn": 4
+                                                        },
+                                                        "class_string": "warn",
+                                                        "decision_tree_rule": {
+                                                          "split_attribute": {
+                                                            "attr": {
+                                                              "precision": 6
+                                                            },
+                                                            "name": "distance_mm",
+                                                            "type": "float"
+                                                          },
+                                                          "split_val": 22.54
+                                                        }
+                                                      },
+                                                      "1": {
+                                                        "node_type": 2,
+                                                        "children": {
+                                                          "0": {
+                                                            "node_type": 2,
+                                                            "children": {
+                                                              "0": {
+                                                                "node_type": 1,
+                                                                "children": null,
+                                                                "class_dist": {
+                                                                  "ok": 1
+                                                                },
+                                                                "class_string": "ok",
+                                                                "decision_tree_rule": {
+                                                                  "split_attribute": "unknown",
+                                                                  "split_val": 0
+                                                                }
+                                                              },
+                                                              "1": {
+                                                                "node_type": 1,
+                                                                "children": null,
+                                                                "class_dist": {
+                                                                  "warn": 2
+                                                                },
+                                                                "class_string": "warn",
+                                                                "decision_tree_rule": {
+                                                                  "split_attribute": "unknown",
+                                                                  "split_val": 0
+                                                                }
+                                                              }
+                                                            },
+                                                            "class_dist": {
+                                                              "ok": 1,
+                                                              "warn": 2
+                                                            },
+                                                            "class_string": "warn",
+                                                            "decision_tree_rule": {
+                                                              "split_attribute": {
+                                                                "attr": {
+                                                                  "precision": 6
+                                                                },
+                                                                "name": "time_since_sampling_min",
+                                                                "type": "float"
+                                                              },
+                                                              "split_val": 52.2
+                                                            }
+                                                          },
+                                                          "1": {
+                                                            "node_type": 2,
+                                                            "children": {
+                                                              "0": {
+                                                                "node_type": 1,
+                                                                "children": null,
+                                                                "class_dist": {
+                                                                  "warn": 1
+                                                                },
+                                                                "class_string": "warn",
+                                                                "decision_tree_rule": {
+                                                                  "split_attribute": "unknown",
+                                                                  "split_val": 0
+                                                                }
+                                                              },
+                                                              "1": {
+                                                                "node_type": 1,
+                                                                "children": null,
+                                                                "class_dist": {
+                                                                  "ok": 15
+                                                                },
+                                                                "class_string": "ok",
+                                                                "decision_tree_rule": {
+                                                                  "split_attribute": "unknown",
+                                                                  "split_val": 0
+                                                                }
+                                                              }
+                                                            },
+                                                            "class_dist": {
+                                                              "ok": 15,
+                                                              "warn": 1
+                                                            },
+                                                            "class_string": "ok",
+                                                            "decision_tree_rule": {
+                                                              "split_attribute": {
+                                                                "attr": {
+                                                                  "precision": 6
+                                                                },
+                                                                "name": "time_to_migrate_s",
+                                                                "type": "float"
+                                                              },
+                                                              "split_val": 219.39999999999998
+                                                            }
+                                                          }
+                                                        },
+                                                        "class_dist": {
+                                                          "ok": 16,
+                                                          "warn": 3
+                                                        },
+                                                        "class_string": "ok",
+                                                        "decision_tree_rule": {
+                                                          "split_attribute": {
+                                                            "attr": {
+                                                              "precision": 6
+                                                            },
+                                                            "name": "estimated_concentration_ppb",
+                                                            "type": "float"
+                                                          },
+                                                          "split_val": 14.815000000000001
+                                                        }
+                                                      }
+                                                    },
+                                                    "class_dist": {
+                                                      "ok": 18,
+                                                      "warn": 7
+                                                    },
+                                                    "class_string": "ok",
+                                                    "decision_tree_rule": {
+                                                      "split_attribute": {
+                                                        "attr": {
+                                                          "precision": 6
+                                                        },
+                                                        "name": "sample_volume_uL",
+                                                        "type": "float"
+                                                      },
+                                                      "split_val": 66.5
+                                                    }
+                                                  },
+                                                  "1": {
+                                                    "node_type": 1,
+                                                    "children": null,
+                                                    "class_dist": {
+                                                      "warn": 2
+                                                    },
+                                                    "class_string": "warn",
+                                                    "decision_tree_rule": {
+                                                      "split_attribute": "unknown",
+                                                      "split_val": 0
+                                                    }
+                                                  }
+                                                },
+                                                "class_dist": {
+                                                  "ok": 18,
+                                                  "warn": 9
+                                                },
+                                                "class_string": "ok",
+                                                "decision_tree_rule": {
+                                                  "split_attribute": {
+                                                    "attr": {
+                                                      "precision": 6
+                                                    },
+                                                    "name": "incerteza_estimativa_ppb",
+                                                    "type": "float"
+                                                  },
+                                                  "split_val": 4.66
+                                                }
+                                              }
+                                            },
+                                            "class_dist": {
+                                              "ok": 35,
+                                              "warn": 9
+                                            },
+                                            "class_string": "ok",
+                                            "decision_tree_rule": {
+                                              "split_attribute": {
+                                                "attr": {
+                                                  "precision": 6
+                                                },
+                                                "name": "sample_temp_C",
+                                                "type": "float"
+                                              },
+                                              "split_val": 20.3
+                                            }
+                                          }
+                                        },
+                                        "class_dist": {
+                                          "ok": 427,
+                                          "warn": 25
+                                        },
+                                        "class_string": "ok",
+                                        "decision_tree_rule": {
+                                          "split_attribute": {
+                                            "attr": {
+                                              "precision": 6
+                                            },
+                                            "name": "tempo_transporte_horas",
+                                            "type": "float"
+                                          },
+                                          "split_val": 18.1
+                                        }
+                                      }
+                                    },
+                                    "class_dist": {
+                                      "ok": 427,
+                                      "warn": 28
+                                    },
+                                    "class_string": "ok",
+                                    "decision_tree_rule": {
+                                      "split_attribute": {
+                                        "attr": {
+                                          "precision": 6
+                                        },
+                                        "name": "lighting_lux",
+                                        "type": "float"
+                                      },
+                                      "split_val": 39.75
+                                    }
+                                  },
+                                  "1": {
+                                    "node_type": 2,
+                                    "children": {
+                                      "0": {
+                                        "node_type": 1,
+                                        "children": null,
+                                        "class_dist": {
+                                          "fail": 1
+                                        },
+                                        "class_string": "fail",
+                                        "decision_tree_rule": {
+                                          "split_attribute": "unknown",
+                                          "split_val": 0
+                                        }
+                                      },
+                                      "1": {
+                                        "node_type": 2,
+                                        "children": {
+                                          "0": {
+                                            "node_type": 1,
+                                            "children": null,
+                                            "class_dist": {
+                                              "ok": 188
+                                            },
+                                            "class_string": "ok",
+                                            "decision_tree_rule": {
+                                              "split_attribute": "unknown",
+                                              "split_val": 0
+                                            }
+                                          },
+                                          "1": {
+                                            "node_type": 2,
+                                            "children": {
+                                              "0": {
+                                                "node_type": 1,
+                                                "children": null,
+                                                "class_dist": {
+                                                  "warn": 1
+                                                },
+                                                "class_string": "warn",
+                                                "decision_tree_rule": {
+                                                  "split_attribute": "unknown",
+                                                  "split_val": 0
+                                                }
+                                              },
+                                              "1": {
+                                                "node_type": 1,
+                                                "children": null,
+                                                "class_dist": {
+                                                  "ok": 2
+                                                },
+                                                "class_string": "ok",
+                                                "decision_tree_rule": {
+                                                  "split_attribute": "unknown",
+                                                  "split_val": 0
+                                                }
+                                              }
+                                            },
+                                            "class_dist": {
+                                              "ok": 2,
+                                              "warn": 1
+                                            },
+                                            "class_string": "ok",
+                                            "decision_tree_rule": {
+                                              "split_attribute": {
+                                                "attr": {
+                                                  "precision": 6
+                                                },
+                                                "name": "estimated_concentration_ppb",
+                                                "type": "float"
+                                              },
+                                              "split_val": 37.51
+                                            }
+                                          }
+                                        },
+                                        "class_dist": {
+                                          "ok": 190,
+                                          "warn": 1
+                                        },
+                                        "class_string": "ok",
+                                        "decision_tree_rule": {
+                                          "split_attribute": {
+                                            "attr": {
+                                              "precision": 6
+                                            },
+                                            "name": "distance_mm",
+                                            "type": "float"
+                                          },
+                                          "split_val": 34.959999999999994
+                                        }
+                                      }
+                                    },
+                                    "class_dist": {
+                                      "fail": 1,
+                                      "ok": 190,
+                                      "warn": 1
+                                    },
+                                    "class_string": "ok",
+                                    "decision_tree_rule": {
+                                      "split_attribute": {
+                                        "attr": {
+                                          "precision": 6
+                                        },
+                                        "name": "time_to_migrate_s",
+                                        "type": "float"
+                                      },
+                                      "split_val": 106.7
+                                    }
+                                  }
+                                },
+                                "class_dist": {
+                                  "fail": 1,
+                                  "ok": 617,
+                                  "warn": 29
+                                },
+                                "class_string": "ok",
+                                "decision_tree_rule": {
+                                  "split_attribute": {
+                                    "attr": {
+                                      "precision": 6
+                                    },
+                                    "name": "preincubation_time_s",
+                                    "type": "float"
+                                  },
+                                  "split_val": 35.25
+                                }
+                              },
+                              "1": {
+                                "node_type": 2,
+                                "children": {
+                                  "0": {
+                                    "node_type": 1,
+                                    "children": null,
+                                    "class_dist": {
+                                      "ok": 4
+                                    },
+                                    "class_string": "ok",
+                                    "decision_tree_rule": {
+                                      "split_attribute": "unknown",
+                                      "split_val": 0
+                                    }
+                                  },
+                                  "1": {
+                                    "node_type": 1,
+                                    "children": null,
+                                    "class_dist": {
+                                      "warn": 5
+                                    },
+                                    "class_string": "warn",
+                                    "decision_tree_rule": {
+                                      "split_attribute": "unknown",
+                                      "split_val": 0
+                                    }
+                                  }
+                                },
+                                "class_dist": {
+                                  "ok": 4,
+                                  "warn": 5
+                                },
+                                "class_string": "warn",
+                                "decision_tree_rule": {
+                                  "split_attribute": {
+                                    "attr": {
+                                      "precision": 6
+                                    },
+                                    "name": "incerteza_estimativa_ppb",
+                                    "type": "float"
+                                  },
+                                  "split_val": 2.49
+                                }
+                              }
+                            },
+                            "class_dist": {
+                              "fail": 1,
+                              "ok": 621,
+                              "warn": 34
+                            },
+                            "class_string": "ok",
+                            "decision_tree_rule": {
+                              "split_attribute": {
+                                "attr": {
+                                  "precision": 6
+                                },
+                                "name": "tilt_deg",
+                                "type": "float"
+                              },
+                              "split_val": 6.4
+                            }
+                          }
+                        },
+                        "class_dist": {
+                          "fail": 1,
+                          "ok": 623,
+                          "warn": 42
+                        },
+                        "class_string": "ok",
+                        "decision_tree_rule": {
+                          "split_attribute": {
+                            "attr": {
+                              "precision": 6
+                            },
+                            "name": "ambient_T_C",
+                            "type": "float"
+                          },
+                          "split_val": 15
+                        }
+                      }
+                    },
+                    "class_dist": {
+                      "fail": 3,
+                      "ok": 623,
+                      "warn": 52
+                    },
+                    "class_string": "ok",
+                    "decision_tree_rule": {
+                      "split_attribute": {
+                        "attr": {
+                          "precision": 6
+                        },
+                        "name": "expiry_days_left",
+                        "type": "float"
+                      },
+                      "split_val": 19
+                    }
+                  },
+                  "1": {
+                    "node_type": 1,
+                    "children": null,
+                    "class_dist": {
+                      "warn": 19
+                    },
+                    "class_string": "warn",
+                    "decision_tree_rule": {
+                      "split_attribute": "unknown",
+                      "split_val": 0
+                    }
+                  }
+                },
+                "class_dist": {
+                  "fail": 3,
+                  "ok": 623,
+                  "warn": 71
+                },
+                "class_string": "ok",
+                "decision_tree_rule": {
+                  "split_attribute": {
+                    "attr": {
+                      "precision": 6
+                    },
+                    "name": "ambient_RH_pct",
+                    "type": "float"
+                  },
+                  "split_val": 90.30000000000001
+                }
+              },
+              "1": {
+                "node_type": 1,
+                "children": null,
+                "class_dist": {
+                  "warn": 20
+                },
+                "class_string": "warn",
+                "decision_tree_rule": {
+                  "split_attribute": "unknown",
+                  "split_val": 0
+                }
+              }
+            },
+            "class_dist": {
+              "fail": 3,
+              "ok": 623,
+              "warn": 91
+            },
+            "class_string": "ok",
+            "decision_tree_rule": {
+              "split_attribute": {
+                "attr": {
+                  "precision": 6
+                },
+                "name": "sample_pH",
+                "type": "float"
+              },
+              "split_val": 8.595
+            }
+          }
+        },
+        "class_dist": {
+          "fail": 36,
+          "ok": 623,
+          "warn": 91
+        },
+        "class_string": "ok",
+        "decision_tree_rule": {
+          "split_attribute": {
+            "attr": {
+              "precision": 6
+            },
+            "name": "control_line_ok",
+            "type": "float"
+          },
+          "split_val": 0.5
+        }
+      }
+    },
+    "class_dist": {
+      "fail": 71,
+      "ok": 623,
+      "warn": 91
+    },
+    "class_string": "ok",
+    "decision_tree_rule": {
+      "split_attribute": {
+        "attr": {
+          "precision": 6
+        },
+        "name": "controle_interno_result",
+        "type": "float"
+      },
+      "split_val": 1.5
+    }
+  },
+  "PruneSplit": 0.1,
+  "Rule": {}
+}
